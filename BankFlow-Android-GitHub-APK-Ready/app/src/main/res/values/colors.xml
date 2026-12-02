@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bankflow_teal">#0F766E</color>
+    <color name="bankflow_teal_dark">#0D9488</color>
+    <color name="bankflow_bg">#F8FAFC</color>
+</resources>
